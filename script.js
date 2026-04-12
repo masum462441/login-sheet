@@ -4,7 +4,7 @@ const message = document.getElementById("message");
 const SHEET_URL =
   "https://docs.google.com/spreadsheets/d/1n7b4KThVCA7hqPuYj_f_8P_wMWouTpDG_KuDdYXBObI/edit#gid=820384739";
 
-// এখানে users add করবে
+
 const users = [
   { username: "masum", password: "135780" },
   { username: "mezbah", password: "12345678" },
