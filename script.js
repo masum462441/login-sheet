@@ -2,7 +2,7 @@ const loginForm = document.getElementById("loginForm");
 const message = document.getElementById("message");
 
 const SHEET_URL =
-  "https://docs.google.com/spreadsheets/d/1n7b4KThVCA7hqPuYj_f_8P_wMWouTpDG_KuDdYXBObI/edit#gid=820384739";
+  "https://docs.google.com/spreadsheets/d/1QAULZSnj0INCtff8kGdCJHKy6rD1xYvy8ggLMx8tKsc/edit?gid=65652411#gid=65652411";
 
 
 const users = [
